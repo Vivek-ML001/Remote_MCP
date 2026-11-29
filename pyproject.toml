@@ -1,0 +1,20 @@
+[project]
+name = "expensive"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Vivek-ML001", email = "vivek@example.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "aiosqlite>=0.22.1",
+    "fastmcp>=4.2.6",
+]
+
+[project.scripts]
+expensive = "expensive:main"
+
+[build-system]
+requires = ["uv_build>=0.13.4,<0.14.0"]
+build-backend = "uv_build"
