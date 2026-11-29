@@ -1,4 +1,4 @@
-#  Remote MCP — Expense Tracker
+#  Remote MCP — Expense Tracker (Local Server)
 
 A **remote MCP (Model Context Protocol) server** that lets an AI assistant like Claude track your expenses. You just talk in plain English — *"Add ₹250 for lunch today"* or *"How much did I spend on travel this month?"* — and the server saves and reads the data from a **Supabase PostgreSQL** database.
 
